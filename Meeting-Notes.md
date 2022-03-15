@@ -1,8 +1,5 @@
 # March 14, 2022
 
-Participants:
-* (add your name to this list)
-
 Possible Agenda:
 * Introductions - what are your goals?
 * Towards consensus on product goals
