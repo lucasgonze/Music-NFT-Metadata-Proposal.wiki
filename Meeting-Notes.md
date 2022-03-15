@@ -16,4 +16,7 @@ Possible Agenda:
   * https://www.notion.so/Additional-thoughts-open-editing-6594b5206f6b49ea8b959458e9225d99
 * Dates and deliverables
 * Missing parties. Are there companies or people to invite?
+* Recording: 
+  * Video: https://us02web.zoom.us/rec/share/Mj5RR9D6twp17L6D7XQXZqEz2eQrAAtA2uMao8q4yZm_5JgSNyYSsJcqOx0cW2nt.TkuXFN7tntA8ULGc
+  * Password: @0en#r16
 
