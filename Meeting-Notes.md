@@ -17,3 +17,7 @@ Possible Agenda:
   * Video: https://us02web.zoom.us/rec/share/Mj5RR9D6twp17L6D7XQXZqEz2eQrAAtA2uMao8q4yZm_5JgSNyYSsJcqOx0cW2nt.TkuXFN7tntA8ULGc
   * Password: @0en#r16
 
+Followups:
+* Identify companies creating music NFTs that include metadata
+* Get connections there
+* Arrange for them to join a followup meeting on a metadata standard
