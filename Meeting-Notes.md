@@ -1,3 +1,20 @@
+# April 1, 2022
+
+Attendees:
+* TBD
+
+Agenda:
+* what you have been working on
+* define group purpose
+* review work to date
+
+Recording:
+* TBD after meeting completed
+
+Followups:
+* TBD
+
+
 # March 14, 2022
 
 Possible Agenda:
