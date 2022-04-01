@@ -1,7 +1,9 @@
 # April 1, 2022
 
 Attendees:
-* TBD
+* Troels Abrahamsen 
+* Aidan Musnitzky
+* Lucas Gonze
 
 Agenda:
 * what you have been working on
@@ -9,10 +11,10 @@ Agenda:
 * review work to date
 
 Recording:
-* TBD after meeting completed
+* https://youtu.be/L1N6OIuCAvs
 
 Followups:
-* TBD
+* No more group meetups, probably. There is probably no real shared purpose. However there is a lot of energy and interest. The followup is find ways to harness that energy and interest to make useful and interesting things.
 
 
 # March 14, 2022
